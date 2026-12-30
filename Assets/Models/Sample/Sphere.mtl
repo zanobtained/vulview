@@ -1,0 +1,12 @@
+# Material for the sample sphere.
+newmtl SphereMaterial
+Ka 0.200000 0.200000 0.200000
+Kd 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ns 96.000000
+Pr 0.420000
+Pm 0.100000
+d 1.000000
+illum 2
+map_Kd Checker.png

@@ -1,0 +1,12 @@
+# Build outputs
+.build/
+build.exe
+build.pdb
+build.ilk
+
+# Editor / OS
+.vs/
+.vscode/
+*.user
+Thumbs.db
+Desktop.ini
